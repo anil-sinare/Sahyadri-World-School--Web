@@ -1,0 +1,37 @@
+/* 🔹 Gradient Overlay */
+.overlay {
+background-color: rgba(0, 125, 197, 0.7);
+
+}
+
+
+/* 🔹 Animation Effects */
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fadeInDown {
+  animation: fadeInDown 1s ease-out forwards;
+}
+
+.fadeInUp {
+  animation: fadeInUp 1.2s ease-out forwards;
+}
