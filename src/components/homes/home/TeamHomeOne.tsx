@@ -31,7 +31,7 @@ const slides = [
   {
     img: "assets/img/sah/DSC08771_11zon_11zon.webp",
     title: "Sahyadri's Young Achievers",
-    text: "Sahyadri students proudly display their innovative space models.",
+    text: "Sahyadri students proudly display their innovative space models",
   },
   {
     img: "assets/img/sah/DSC09278_11zon_11zon.webp",
@@ -40,19 +40,22 @@ const slides = [
   },
   {
     img: "assets/img/sah/DSC09315_11zon_11zon.webp",
-    title: "Sahyadri Culinary Stars Shine",
-    text: "Proud Sahyadri World School students in chef hats eagerly present the healthy dishes they prepared.",
+    title: "Creative Culinary Skills Activity Time",
+    text: "Students gain valuable life skills and teamwork while proudly presenting their culinary creations",
   },
   {
     img: "assets/img/sah/extra_11zon (1)_11zon.webp",
     title: "Performing Art Studio",
-    text: "Creative Workshops - Pottery, Macrame Weaving, Resin Art & more. Theatre | Dance | Music | Art",
+    text: "The Performing Art Studio brings stories to life through vibrant dance and drama, celebrating culture and creativity",
   },
   {
     img: "assets/img/sah/DSC09108_11zon_11zon.webp",
-    title: "Archery demands intense focus",
-    text: "Sahyadri student shows skillful concentration and sportsmanship.",
+    title: "Our student shows great focus while practicing archery",
+    text: "Students learn to focus and aim high with our Archery program",
   },
+
+
+
   {
     img: "assets/img/sah/DSC09151_11zon_11zon.webp",
     title: "Joyful Gymnastics Stars",
@@ -60,7 +63,7 @@ const slides = [
   },
   {
     img: "assets/img/sah/A2_11zon_11zon (2).webp",
-    title: "Grace and Unity Dance",
+    title: "Celebrating the Spirit of Sahyadri Through Dance",
     text: "Students perform a powerful traditional dance celebrating cultural arts nurtured by Sahyadri World School.",
   },
 
@@ -69,28 +72,28 @@ const slides = [
   {
     img: "assets/img/imgnew/IMG_6931_11zon11_11zon.webp",
     title: "Aspire to Achieve Greatness",
-    text: "Every small step you take today is a giant leap towards the successful future you are building!",
+    text: "Every small step you take today is a giant leap towards the successful future you are building",
   },
     {
     img: "assets/img/imgnew/IMG_6915_11zon_11zon.webp",
-    title: "The Architects of Tomorrow",
-    text: "Teachers, your dedication is the foundation upon which future leaders and innovators build their dreams",
+    title: "The Sahyadri Family Celebrating Creativity and Community Spirit",
+    text: "This event beautifully captured the talent and collaborative heart of our entire Sahyadri community",
   },
     {
     img: "assets/img/imgnew/IMG_6916_11zon_11zon.webp",
-    title: "Learning is a Shared Journey",
-    text: "Together, teachers and students create a vibrant community where curiosity thrives and every mind is encouraged to explore",
+    title: "School Friends on an Adventure",
+    text: "Big smiles and new friends Learning is fun when we do it together",
   },
+
+
+
+
     {
     img: "assets/img/imgnew/IMG_6908_11zon_11zon.webp",
     title: "Celebrating Collaborative Success",
     text: "When teachers guide with wisdom and students strive with determination, the entire school community achieves brilliance together",
   },
-    {
-    img: "assets/img/imgnew/IMG_6904_11zon_11zon (1).webp",
-    title: "Nurturing Global Citizens",
-    text: "Through creative projects, teachers inspire students to become passionate advocates for a better and greener future for our planet",
-  },
+   
   
 ];
 

@@ -1205,28 +1205,28 @@ const InfrastructureSection = () => {
     {
       title: "State-of-the-Art Sports Complex",
       desc: "Badminton, Skating, Turf Grounds, and Indoor Sports Arenas built to encourage teamwork, discipline, and athletic excellence.",
-      img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp",
+      img: "/assets/img/imgnew/11zon.webp",
       icon: "flaticon-football",
       gradient: "linear-gradient(135deg, #fee2e2 0%, #fef2f2 100%)",
     },
     {
       title: "Dedicated Arts & Performance Studios",
       desc: "Spaces for Theatre, Music, Dance, and Fine Arts where students express creativity, build confidence, and nurture artistic talent.",
-      img: "/assets/img/sah/arch.jpeg",
+      img: "/assets/img/imgnew/A2_11zon_11zon (2).webp",
       icon: "flaticon-music",
       gradient: "linear-gradient(135deg, #f5e0ff 0%, #faf5ff 100%)",
     },
     {
       title: "Wellness & Mindfulness Hub",
       desc: "Counseling rooms, meditation zones, and holistic well-being programs designed to support emotional balance and student happiness.",
-      img: "/assets/img/sah/Gymn.jpeg",
+      img: "/assets/img/imgnew/15-Benefits-Of-Meditation-For-Students.jpg",
       icon: "flaticon-lotus",
       gradient: "linear-gradient(135deg, #e0f2fe 0%, #f0f9ff 100%)",
     },
     {
       title: "Green & Sustainable Campus",
       desc: "Eco-friendly infrastructure featuring solar power, rainwater harvesting, and organic gardens fostering environmental awareness and sustainable living.",
-      img: "/assets/img/sah/extra.jpeg",
+      img: "/assets/img/imgnew/IMG_6905_11zon_11zon.webp",
       icon: "flaticon-leaf",
       gradient: "linear-gradient(135deg, #dcfce7 0%, #f0fdf4 100%)",
     },
@@ -1269,7 +1269,7 @@ const InfrastructureSection = () => {
       <div className="container">
         {/* Header */}
         <div className="text-center mb-5">
-          <h6
+          <h6 className="mb-3"
             style={{
               color: "#0066cc",
               letterSpacing: "1px",

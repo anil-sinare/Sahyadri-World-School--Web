@@ -44,7 +44,7 @@ const FooterTwo = () => {
           <div className="footer-banner-items">
             <div className="row g-4">
               {/* Teacher CTA */}
-              <div className="col-lg-6">
+              {/* <div className="col-lg-6">
                 <div className="footer-banner style-2">
                   <div className="content">
                     <h3 className="wow fadeInUp">
@@ -65,17 +65,86 @@ const FooterTwo = () => {
                   <div className="thumb">
                     <img
                       style={{ width: "80%", borderRadius: "10px" }}
-                      src="assets/img/footer/teacher_11zon_11zon.webp"
+                      src="assets/img/footer/DSC08718 (1) (1)_11zon.webp"
                       alt="teacher"
                       className="wow fadeInUp"
                       data-wow-delay="0.7s"
                     />
                   </div>
                 </div>
-              </div>
+              </div> */}
+              <div className="col-lg-6">
+  <div className="footer-banner style-2 d-flex align-items-center justify-content-between flex-wrap">
+    
+    {/* 🟦 Left Content Section */}
+    <div
+      className="content"
+      style={{
+        flex: "1 1 50%",
+        paddingRight: "20px",
+      }}
+    >
+      <h3
+        className="wow fadeInUp"
+        
+      >
+        Join Our Teaching Community
+      </h3>
+
+      <p
+        className="wow fadeInUp"
+        data-wow-delay=".3s"
+        style={{
+         fontSize: "16px",
+          color: "#444",
+          lineHeight: "1.7",
+          marginBottom: "20px",
+          
+        }}
+      >
+        We welcome passionate educators who believe in shaping young minds
+        with knowledge, values, and creativity.
+      </p>
+
+      <button
+        onClick={() => setShowModal(true)}
+        className="theme-btn wow fadeInUp"
+        data-wow-delay=".5s"
+      >
+        Apply Now
+      </button>
+    </div>
+
+    {/* 🟨 Right Image Section */}
+    <div
+      className="thumb d-flex justify-content-center align-items-center"
+      style={{
+        flex: "1 1 45%",
+        textAlign: "center",
+        // moves image slightly down for visual balance
+      }}
+    >
+      <img
+        src="assets/img/footer/DSC08718 (1) (1)_11zon.webp"
+        alt="teacher"
+        className="wow fadeInUp"
+        data-wow-delay="0.7s"
+        style={{
+          width: "100%",
+          maxWidth: "230px", // ✅ perfect balance for large screens
+          height: "250px",
+          borderRadius: "12px",
+          objectFit: "cover",
+          boxShadow: "0 4px 12px rgba(0,0,0,0.08)",
+        }}
+      />
+    </div>
+  </div>
+</div>
+
 
               {/* Student CTA */}
-              <div className="col-lg-6">
+              {/* <div className="col-lg-6">
                 <div className="footer-banner style-2">
                   <div className="content">
                     <h3 className="wow fadeInUp">Admissions Open 2025–26</h3>
@@ -103,7 +172,70 @@ const FooterTwo = () => {
                     />
                   </div>
                 </div>
-              </div>
+              </div> */}
+              <div className="col-lg-6">
+  <div className="footer-banner style-2 d-flex align-items-center justify-content-between flex-wrap">
+    <div className="content" style={{ flex: "1 1 50%", paddingRight: "20px" }}>
+      <h3
+        className="wow fadeInUp"
+                
+      >
+        Admissions Open 2026–27
+      </h3>
+      <p
+        className="wow fadeInUp"
+        data-wow-delay=".3s"
+        style={{
+          fontSize: "16px",
+          color: "#444",
+          lineHeight: "1.7",
+          marginBottom: "0px",
+        }}
+      >
+        Enroll your child in an environment that inspires learning, character
+        building, and all-round development. We welcome you to the Sahyadri
+        family!
+      </p>
+      <Link
+        to="/admission"
+        className="theme-btn wow fadeInUp"
+        data-wow-delay=".5s"
+      >
+        Apply for Admission
+      </Link>
+    </div>
+
+    {/* ✅ Optimized Image Section */}
+    <div
+      className="thumb d-flex justify-content-center align-items-center "
+      style={{
+        flex: "1 1 45%",
+        textAlign: "center",
+         
+      }}
+    >
+      <img
+        src="assets/img/footer/DSC08859 (1) (1)_11zon.webp"
+        alt="student"
+        className="wow img-custom-anim-left  "
+        data-wow-duration="1.5s"
+        data-wow-delay="0.3s"
+        style={{
+          width: "100%",
+          maxWidth: "250px", // ✅ keeps image proportionate on large screens
+          height: "220px",
+          borderRadius: "12px",
+          objectFit: "cover",
+          margin: "0 auto",
+          
+         
+
+        }}
+      />
+    </div>
+  </div>
+</div>
+
             </div>
           </div>
 
@@ -154,10 +286,10 @@ const FooterTwo = () => {
 
               {/* Academics */}
               <div
-                className="col-xl-3 col-lg-4 col-md-6 ps-lg-5 wow fadeInUp"
+                className="col-xl-2 col-lg-4 col-md-6 ps-lg-5 wow fadeInUp"
                 data-wow-delay=".4s"
               >
-                <div className="single-footer-widget">
+                {/* <div className="single-footer-widget">
                   <div className="widget-head">
                     <h3>Academics</h3>
                   </div>
@@ -178,12 +310,12 @@ const FooterTwo = () => {
                       <Link to="/">Arts & Culture</Link>
                     </li>
                   </ul>
-                </div>
+                </div> */}
               </div>
 
               {/* Quick Links */}
               <div
-                className="col-xl-3 col-lg-4 col-md-6 ps-lg-5 wow fadeInUp"
+                className="col-xl-4 col-lg-4 col-md-6 ps-lg-5 wow fadeInUp"
                 data-wow-delay=".6s"
               >
                 <div className="single-footer-widget">
@@ -198,10 +330,10 @@ const FooterTwo = () => {
                       <Link to="/admissions">Admissions</Link>
                     </li>
                     <li>
-                      <Link to="/">Campus & Facilities</Link>
+                      <Link to="/gallery">Campus & Facilities</Link>
                     </li>
                     <li>
-                      <Link to="/">Student Life</Link>
+                      <Link to="/gallery">Student Life</Link>
                     </li>
                     <li>
                       <Link to="/contact">Contact Us</Link>
@@ -234,7 +366,7 @@ Sahyadri World School, Shine City, Chikhali, Vitthal Nagar, Pimpri-Chinchwad, Ma
                           href="mailto:info@sahyadriworldschool.in"
                           className="link"
                         >
-                         admin@sahyadriworldschool.com  
+                         admin@sahyadriworld.com  
                         </a>
                       </li>
                       <li>
@@ -430,3 +562,7 @@ Sahyadri World School, Shine City, Chikhali, Vitthal Nagar, Pimpri-Chinchwad, Ma
 };
 
 export default FooterTwo;
+
+
+
+

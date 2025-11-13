@@ -112,7 +112,11 @@ import "bootstrap/dist/css/bootstrap.min.css";
 const FunfactHomeFour = () => {
   return (
     <>
-      <section className="meet-fun-section fix section-padding">
+      {/* <section className="meet-fun-section fix section-padding"> */}
+      <section
+  className="meet-fun-section fix px-4 py-10 md:px-8 md:py-20 lg:px-12 lg:py-24"
+>
+
         <div className="container">
           {/* Optional title section */}
           {/* 

@@ -234,17 +234,7 @@ const GalleryArea = () => {
                     title: "Morning Assembly Inspires Greatness Now.",
                     cat: "Campus Life",
                   },
-                      {
-                    img: "/assets/img/sah/DSC09327_11zon (1)_11zon.webp", 
-                    title: "Digital Skills Build Future Success.",
-                    cat: "Events",
-                  },
-                      {
-                    img: "/assets/img/sah/DSC09282_11zon_11zon.webp", 
-                    title: "Focused Minds Shape Bright Futures",
-                    cat: "Campus Life",
-                  },
-                  
+                     
                  
                   
 
@@ -258,12 +248,12 @@ const GalleryArea = () => {
                   },
                       {
                     img: "/assets/img/imgnew/IMG_6933_11zon_11zon.webp", 
-                    title: "Explore learning, drive future success",
+                    title: "School visit to See the Amazing Cars",
                     cat: "Campus Life",
                   },
                       {
                     img: "/assets/img/imgnew/IMG_6932_11zon_11zon.webp", 
-                    title: "Dream big, study hard, achieve",
+                    title: "The students enjoyed their exciting school visit to the Mercedes-Benz center",
                     cat: "Campus Life",
                   },
                   
@@ -324,13 +314,7 @@ const GalleryArea = () => {
                   
 
 
-                     {
-                    img: "/assets/img/imgnew/IMG_6917_11zon_11zon.webp", 
-                    title: "Students lead with bright futures",
-                    cat: "Campus Life",
-                  },
-                  
-
+                     
 
                   //    {
                   //   img: "/assets/img/imgnew/IMG_6907_11zon_11zon.webp", 
@@ -352,11 +336,7 @@ const GalleryArea = () => {
 
 
 
-     {
-                    img: "/assets/img/imgnew/IMG_6901_11zon_11zon.webp", 
-                    title: "Meet your heroes, stay inspired",
-                    cat: "Campus Life",
-                  },
+    
                   
 
                      {
@@ -806,17 +786,8 @@ const GalleryArea = () => {
                     title: "Morning Assembly Inspires Greatness Now.",
                     cat: "Campus Life",
                   },
-                      {
-                    img: "/assets/img/sah/DSC09327_11zon (1)_11zon.webp", 
-                    title: "Digital Skills Build Future Success.",
-                    cat: "Campus Life",
-                  },
-                      {
-                    img: "/assets/img/sah/DSC09282_11zon_11zon.webp", 
-                    title: "Focused Minds Shape Bright Futures",
-                    cat: "Campus Life",
-                  },
-                  
+                    
+                   
                   
                   
 
@@ -827,25 +798,24 @@ const GalleryArea = () => {
                     title: "Teamwork lifts everyone higher",
                     cat: "Campus Life",
                   },
-                      {
+                 {
                     img: "/assets/img/imgnew/IMG_6933_11zon_11zon.webp", 
-                    title: "Explore learning, drive future success",
+                    title: "School visit to See the Amazing Cars",
                     cat: "Campus Life",
                   },
                       {
                     img: "/assets/img/imgnew/IMG_6932_11zon_11zon.webp", 
-                    title: "Dream big, study hard, achieve",
+                    title: "The students enjoyed their exciting school visit to the Mercedes-Benz center",
                     cat: "Campus Life",
-                  },
-                     {
-                    img: "/assets/img/imgnew/IMG_6917_11zon_11zon.webp", 
-                    title: "Students lead with bright futures",
+                  },  
+
+
+      {
+                    img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp", 
+                    title: "Be proud of your effort",
                     cat: "Campus Life",
                   },
                   
-
-
- 
                   
                      {
                     img: "/assets/img/imgnew/IMG_6915_11zon_11zon.webp", 
@@ -856,7 +826,9 @@ const GalleryArea = () => {
                 
 
 
-                  
+               
+
+
 
 
                      {
@@ -872,21 +844,7 @@ const GalleryArea = () => {
                     cat: "Campus Life",
                   },
                   
-                       {
-                    img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp", 
-                    title: "Be proud of your effort",
-                    cat: "Campus Life",
-                  },
-                  
-
-
-                      {
-                    img: "/assets/img/imgnew/IMG_6901_11zon_11zon.webp", 
-                    title: "Meet your heroes, stay inspired",
-                    cat: "Campus Life",
-                  },
-
-
+                     
 
 
 

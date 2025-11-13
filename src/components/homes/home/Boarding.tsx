@@ -563,7 +563,7 @@ const DayBoarding = () => {
             }}
           >
             <img
-              src="/assets/img/imgnew/DSC09327_11zon_11zon.webp"
+              src="/assets/img/imgnew/robotics_11zon.webp"
               alt="AI, Robotics and 3D Printing Labs"
               className="img-fluid rounded-4 shadow"
               style={{
