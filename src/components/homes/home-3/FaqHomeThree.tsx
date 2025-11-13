@@ -161,8 +161,8 @@ const FaqHomeThree = () => {
     }}
   >
     {/* Main Image */}
-    <img
-      src="assets/img/sah/win_11zon_11zon.webp"
+    {/* <img
+      src="assets/img/sah/1_11zon_11zon.webp"
       alt="FAQ Illustration"
       className="wow img-custom-anim-left"
       style={{
@@ -171,8 +171,23 @@ const FaqHomeThree = () => {
         maxWidth: "500px",
         height: "auto",
         objectFit: "cover",
+
       }}
-    />
+    /> */}
+    <img
+  src="assets/img/sah/1_11zon_11zon.webp"
+  alt="FAQ Illustration"
+  className="wow img-custom-anim-left"
+  style={{
+    borderRadius: "30px",
+    width: "100%",
+    maxWidth: "500px",
+    height: "auto",
+    objectFit: "cover",
+  // 🔹 Moves image slightly upward
+  }}
+/>
+
 
     {/* Secondary Image */}
     <div
@@ -194,6 +209,7 @@ const FaqHomeThree = () => {
           maxWidth: "300px",
           height: "auto",
           objectFit: "cover",
+             marginBottom: "-50px",
         }}
       />
     </div>

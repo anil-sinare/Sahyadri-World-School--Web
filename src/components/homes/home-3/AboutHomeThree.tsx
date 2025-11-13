@@ -66,7 +66,7 @@ const AboutHomeThree = () => {
                     >
                       <h3>
                         <span className="odometer" data-count="99">
-                          <Count number={10000} text="+" />
+                          <Count number={10} text=" k+" />
                         </span>
                       </h3>
                       <p>Satisfied Students</p>

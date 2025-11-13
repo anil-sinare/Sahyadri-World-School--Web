@@ -62,11 +62,8 @@ const GalleryArea = () => {
                     title: "Gymnastics & Physical Training",
                     cat: "Activities",
                   },
-                  {
-                    img: "/assets/img/sah/foot_11zon.webp",
-                    title: "Football & Team Spirit",
-                    cat: "Sports",
-                  },
+                   
+                  
                   {
                     img: "/assets/img/sah/arch_11zon_11zon.webp",
                     title: "Architecture Learning Zone",
@@ -84,9 +81,14 @@ const GalleryArea = () => {
                   },
               
                   {
-                    img: "/assets/img/sah/win_11zon_11zon.webp",
-                    title: "Student Achievements & Awards",
+                    img: "/assets/img/imgnew/A2_11zon_11zon (2).webp",
+                    title: "Performing Arts & Music Studio",
                     cat: "Events",
+                  },
+                    {
+                    img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp", 
+                    title: "Be proud of your effort",
+                    cat: "Campus Life",
                   },
                   
 
@@ -420,11 +422,6 @@ const GalleryArea = () => {
                   },
                   
 
-                       {
-                    img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp", 
-                    title: "Be proud of your effort",
-                    cat: "Campus Life",
-                  },
                   
 
 
@@ -479,9 +476,9 @@ const GalleryArea = () => {
                 {[
 
                   
-                   {
-                    img: "/assets/img/sah/win_11zon_11zon.webp",
-                    title: "Student Achievements & Awards",
+                 {
+                    img: "/assets/img/imgnew/A2_11zon_11zon (2).webp",
+                    title: "Performing Arts & Music Studio",
                     cat: "Events",
                   },
                   
@@ -557,13 +554,11 @@ const GalleryArea = () => {
                   },
 
 
-                  {
-                    img: "/assets/img/sah/foot_11zon.webp",
-                    title: "Football Practice",
-                    cat: "Activities",
+              {
+                    img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp", 
+                    title: "Be proud of your effort",
+                    cat: "Campus Life",
                   },
-
-                  
    {
                     img: "/assets/img/imgnew/IMG_6930_11zon_11zon.webp", 
                     title: "Creative hands build beautiful things",

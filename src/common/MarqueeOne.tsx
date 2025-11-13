@@ -2,11 +2,21 @@ const MarqueeOne = ({ style_2 }: any) => {
   return (
     <>
       <div className="marquee-section style-header">
-        <div
+        {/* <div
           className={`mycustom-marque ${
             style_2 ? "theme-green-bg-1" : "header-marque theme-blue-bg"
           }`}
-        >
+        > */}
+
+           {/* <div
+  className={`mycustom-marque ${style_2 ? "theme-green-bg-1" : "header-marque"}`}
+  style={{ backgroundColor: "#1fa6c6" }}
+> */}
+   <div
+  className={`mycustom-marque ${style_2 ? "theme-green-bg-1" : "header-marque"}`}
+  style={{ backgroundColor: "#0093c9" }}
+>
+
           <div className="scrolling-wrap">
             {/* Row 1 */}
             <div className="comm">

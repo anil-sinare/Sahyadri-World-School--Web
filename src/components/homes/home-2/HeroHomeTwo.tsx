@@ -255,6 +255,96 @@
 
 
 
+// import "bootstrap/dist/css/bootstrap.min.css";
+
+// const OurSchools = () => {
+//   return (
+//     <section
+//       className="position-relative w-100 overflow-hidden"
+//       style={{
+//         fontFamily: "Poppins, sans-serif",
+//       }}
+//     >
+//       {/* 🔹 Responsive Image Header Section */}
+//       <div
+//         className="position-relative d-flex justify-content-center align-items-center"
+//         style={{
+//           width: "100%",
+//           overflow: "hidden",
+//         }}
+//       >
+//         {/* 🖥️ Desktop Image */}
+//         <img
+//           src="assets/img/hero/hero_11zon.webp"
+//           alt="Our Schools Desktop"
+//           className="img-fluid hero-img desktop-banner"
+//           style={{
+//             width: "100%",
+//             height: "auto",
+//             objectFit: "contain",
+//             objectPosition: "center",
+//             maxHeight: "75vh",
+//             display: "block",
+//           }}
+//         />
+
+//         {/* 📱 Mobile Image */}
+//         <img
+//           // src="/assets/img/imgnew/website banner 360 X 640 - Copy_11zon_11zon.webp"
+//            src="/assets/img/imgnew/MOBILE VIEW (1) (1)_11zon.webp"
+//           alt="Our Schools Mobile"
+//           className="img-fluid hero-img mobile-banner"
+//           style={{
+//             width: "100vw",
+//             height: "100vh",
+//             objectFit: "cover",
+//             objectPosition: "center",
+//             display: "none", // hidden by default
+//           }}
+//         />
+//       </div>
+
+//       {/* 🔹 CSS Media Queries */}
+//       <style>
+//         {`
+//           /* Default: show desktop banner, hide mobile */
+//           .desktop-banner {
+//             display: block;
+//           }
+//           .mobile-banner {
+//             display: none;
+//           }
+
+//           /* 📱 For mobile devices only */
+//           @media (max-width: 768px) {
+//             .desktop-banner {
+//               display: none !important;
+//             }
+//             .mobile-banner {
+//               display: block !important;
+//               width: 100vw !important;
+//               height: 100vh !important;
+//               object-fit: cover !important;
+//               object-position: center !important;
+//             }
+
+//             /* Prevent extra space or scroll */
+//             body, html {
+//               margin: 0;
+//               padding: 0;
+//               overflow-x: hidden;
+//             }
+//           }
+//         `}
+//       </style>
+//     </section>
+//   );
+// };
+
+// export default OurSchools;
+
+
+
 import "bootstrap/dist/css/bootstrap.min.css";
 
 const OurSchools = () => {
@@ -323,7 +413,7 @@ const OurSchools = () => {
             .mobile-banner {
               display: block !important;
               width: 100vw !important;
-              height: 100vh !important;
+              height: 70vh !important;
               object-fit: cover !important;
               object-position: center !important;
             }

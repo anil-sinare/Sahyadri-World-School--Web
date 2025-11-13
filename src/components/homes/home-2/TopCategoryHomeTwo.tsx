@@ -1205,7 +1205,7 @@ const InfrastructureSection = () => {
     {
       title: "State-of-the-Art Sports Complex",
       desc: "Badminton, Skating, Turf Grounds, and Indoor Sports Arenas built to encourage teamwork, discipline, and athletic excellence.",
-      img: "/assets/img/sah/foot.jpeg",
+      img: "/assets/img/imgnew/IMG_6908_11zon_11zon.webp",
       icon: "flaticon-football",
       gradient: "linear-gradient(135deg, #fee2e2 0%, #fef2f2 100%)",
     },
